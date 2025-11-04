@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | BikesRUs Outlet</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/contact.js"></script> 
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="assets/img/bike_logo.png" alt="BikesRUs Outlet logo" aria-label="Go to Home Page">
+    </a>
+
+    <nav class="nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" type="button">
+        ☰
+        <span class="visually-hidden">Toggle Menu</span>
+      </button>
+
+      <ul id="menu" class="menu" role="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services/index.html">Services</a></li>
+        <li><a href="bikes.html">Bikes</a></li>
+        <li><a class="btn" href="donate.html">Donate</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contact Our Outlet</h1>
+
+    <div class="grid-2">
+      <form id="contactForm" class="form" novalidate>
+          <h2>Send a General Message</h2>
+          
+          <label for="contactName">Your Name:</label>
+          <input id="contactName" name="contactName" type="text" required placeholder="Your full name">
+
+          <label for="contactEmail">Your Email:</label>
+          <input id="contactEmail" name="contactEmail" type="email" required placeholder="you@example.com">
+          
+          <label for="subject">Type of Message (Subject):</label>
+          <select id="subject" name="subject" required>
+              <option value="">-- Select message type --</option>
+              <option value="General Query">General Query</option>
+              <option value="Bike Donation Offer">Bike Donation Offer</option>
+              <option value="Feedback">Feedback/Suggestions</option>
+              <option option value="Complaint">Formal Complaint</option>
+          </select>
+
+          <label for="fullMessage">Your Full Message:</label>
+          <textarea id="fullMessage" name="fullMessage" rows="6" minlength="20" required 
+                    placeholder="Type your message here..."
+                    title="Please provide a message of at least 20 characters."></textarea>
+
+          <button class="btn" type="button" onclick="validateAndCompileEmail()">Send Message via Email</button>
+          
+          <div id="contactMessage" style="margin-top: 15px; padding: 10px; border: 1px solid #ccc;"></div>
+      </form>
+
+      <div class="contact-info">
+        <h2>Outlet Information</h2>
+        <p>Gugulethu Township, Cape Town, WC</p>
+
+        <p>
+          <strong>Phone:</strong>
+          <a href="tel:+27721234567">+27 (72) 123 4567</a><br>
+          <strong>Email:</strong>
+          <a href="mailto:management@bikesrus.org">management@bikesrus.org</a>
+        </p>
+
+        <a class="btn btn-secondary" href="tel:+27721234567">Call Outlet</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <small>&copy; 2025 BikesRUs Outlet. All rights reserved.</small>
+      <address>
+        <strong>Location:</strong> Gugulethu, Cape Town • 
+        <strong>Phone:</strong> <a href="tel:+27721234567">+27 (72) 123 4567</a> • 
+        <strong>Email:</strong> <a href="mailto:management@bikesrus.org">management@bikesrus.org</a>
+      </address>
+    </div>
+  </footer>
+
+</body>
+</html>

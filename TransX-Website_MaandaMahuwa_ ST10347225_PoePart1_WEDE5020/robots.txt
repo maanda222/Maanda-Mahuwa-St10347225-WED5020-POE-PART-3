@@ -1,0 +1,12 @@
+# robots.txt for TransX Logistics
+User-agent: *
+# Allow access to all pages (Standard setting)
+Allow: /
+
+# Disallow specific folders/files (Adjust this list if you need to hide certain pages)
+Disallow: /admin/
+Disallow: /tmp/
+Disallow: /private-docs/
+
+# Link to your sitemap file (Crucial for search engines)
+Sitemap: https://yourdomain.com/sitemap.xml
